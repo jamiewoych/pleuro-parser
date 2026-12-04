@@ -3863,3 +3863,11 @@
 2026-12-04 22:44:41.673512 - Animals moved by jw: SAL_396 to Rack 10
 2026-12-04 22:44:41.674829 - Animals moved by jw: SAL_412 to Rack 10
 2026-12-04 22:44:42.887086 - Pushing Changes by jw: Changes saved
+2026-12-04 23:09:53.249088 - Edit by JW: SAL_389 - Cohort: nan → Terra N; Date_of_Terra: nan → 2025-12-29
+2026-12-04 23:10:26.124218 - Edit by JW: SAL_389 - Environmental_Condition: Aquatic → Terrestrial; Diet: nan → Gummy Schedule; Cohort: Terra N → Terra N; Date_of_Terra: 2025-12-29 → 2025-12-29
+2026-12-04 23:11:35.360354 - Edit by JW: SAL_384 - Date_of_Terra: nan → 2025-12-29
+2026-12-04 23:11:35.444894 - Edit by JW: SAL_392 - Date_of_Terra: nan → 2025-12-29
+2026-12-04 23:11:35.541872 - Edit by JW: SAL_393 - Date_of_Terra: nan → 2025-12-29
+2026-12-04 23:11:35.652483 - Edit by JW: SAL_364 - Date_of_Terra: nan → 2025-12-29
+2026-12-04 23:11:35.773550 - Edit by JW: SAL_363 - Date_of_Terra: nan → 2025-12-29
+2026-12-04 23:22:58.381036 - Pushing Changes by JW: Changes saved
