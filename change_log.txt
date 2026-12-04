@@ -3850,3 +3850,11 @@
 2026-12-04 20:24:13.360831 - Added Clutch by jw: 10/19/2026 from 564, 563, 538, 562 G6s swedish
 2026-12-04 20:24:29.695422 - Added Clutch by jw: 11/28/2026 from 207, 208 x 027, 028
 2026-12-04 20:24:31.452782 - Pushing Changes by jw: Changes saved
+2026-12-04 22:04:30.904372 - Animals moved by JW: SAL_259 to Rack 10
+2026-12-04 22:09:29.720787 - Animals moved by JW: SAL_259 to Rack 10
+2026-12-04 22:09:29.722939 - Animals moved by JW: SAL_258 to Rack 10
+2026-12-04 22:09:29.724409 - Animals moved by JW: SAL_256 to Rack 10
+2026-12-04 22:11:05.757913 - Edit by JW: SAL_259 - Experimental_History: nan → reterrestrialized Oct 8 2024; Date_of_Terra: nan → 2024-05-08; Date_of_Reaqua: nan → 2024-08-09
+2026-12-04 22:11:05.845966 - Edit by JW: SAL_258 - Experimental_History: nan → reterrestrialized Oct 8 2024; Date_of_Terra: nan → 2024-05-08; Date_of_Reaqua: nan → 2024-08-09
+2026-12-04 22:11:05.949978 - Edit by JW: SAL_256 - Experimental_History: nan → reterrestrialized Oct 8 2024; Date_of_Terra: nan → 2024-05-08; Date_of_Reaqua: nan → 2024-08-09
+2026-12-04 22:11:24.142264 - Pushing Changes by JW: Changes saved

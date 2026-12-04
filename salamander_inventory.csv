@@ -128,9 +128,9 @@ SAL_252,AABL1550,Rack 8,A2,12/9/23 0:00,Reaqua I,Reaqua,Unknown,,WT,AMMM JW ,Ple
 SAL_253,AABL1550,Rack 8,A2,12/9/23 0:00,Reaqua I,Reaqua,Unknown,,WT,AMMM JW ,Pleurodeles waltl,,,7/30/24 0:00,6/2/25,Gummy Schedule
 SAL_254,AABL1550,Rack 8,A2,12/9/23 0:00,Reaqua I,Reaqua,Unknown,,WT,AMMM JW ,Pleurodeles waltl,,,7/30/24 0:00,6/2/25,Gummy Schedule
 SAL_255,AABL1550,Rack 8,A2,12/9/23 0:00,Reaqua I,Reaqua,Unknown,,WT,AMMM JW ,Pleurodeles waltl,,,7/30/24 0:00,6/2/25,Gummy Schedule
-SAL_256,AABL1550,Rack 10,C2,11/24/23 0:00,Terra J,Terrestrial,Unknown,F1,hsyn-GCaMP6s,ECJ TS Imaging,Pleurodeles waltl,,,,,Gummy Schedule
-SAL_258,AABL1550,Rack 10,C2,11/24/23 0:00,Terra J,Terrestrial,Unknown,F1,hsyn-GCaMP6s,ECJ TS Imaging,Pleurodeles waltl,,,,,Gummy Schedule
-SAL_259,AABL1550,Rack 13 - Off,A2,11/24/23 0:00,Terra J,Terrestrial,Unknown,F1,hsyn-GCaMP6s,ECJ TS Imaging,Pleurodeles waltl,,,,,Gummy Schedule
+SAL_256,AABL1550,Rack 10,C3,11/24/23 0:00,Terra J,Terrestrial,Unknown,F1,hsyn-GCaMP6s,ECJ TS Imaging,Pleurodeles waltl,reterrestrialized Oct 8 2024,,2024-05-08,2024-08-09,Gummy Schedule
+SAL_258,AABL1550,Rack 10,C3,11/24/23 0:00,Terra J,Terrestrial,Unknown,F1,hsyn-GCaMP6s,ECJ TS Imaging,Pleurodeles waltl,reterrestrialized Oct 8 2024,,2024-05-08,2024-08-09,Gummy Schedule
+SAL_259,AABL1550,Rack 10,C3,11/24/23 0:00,Terra J,Terrestrial,Unknown,F1,hsyn-GCaMP6s,ECJ TS Imaging,Pleurodeles waltl,reterrestrialized Oct 8 2024,,2024-05-08,2024-08-09,Gummy Schedule
 SAL_262,AABF2564,Rack 2,C3,4/15/24 0:00,Trackerseq,Aquatic,Unknown,,WT,AD High Signal ,Pleurodeles waltl,AD Trackerseq high signal,,,,
 SAL_264,AABF2564,Rack 2,C3,4/15/24 0:00,Trackerseq,Aquatic,Unknown,,WT,AD High Signal ,Pleurodeles waltl,AD Trackerseq high signal,,,,
 SAL_265,AABF2564,Rack 2,C3,4/15/24 0:00,Trackerseq,Aquatic,Unknown,,WT,AD High Signal ,Pleurodeles waltl,AD Trackerseq high signal,,,,
