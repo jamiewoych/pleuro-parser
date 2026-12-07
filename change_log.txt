@@ -3871,3 +3871,7 @@
 2026-12-04 23:11:35.652483 - Edit by JW: SAL_364 - Date_of_Terra: nan → 2025-12-29
 2026-12-04 23:11:35.773550 - Edit by JW: SAL_363 - Date_of_Terra: nan → 2025-12-29
 2026-12-04 23:22:58.381036 - Pushing Changes by JW: Changes saved
+2026-12-07 16:33:24.741585 - Euthanized by ts: SAL_384 on 12/07/2026
+2026-12-07 16:33:48.959386 - Euthanized by ts: SAL_392 on 12/07/2026
+2026-12-07 16:34:21.099560 - Euthanized by ts: SAL_393 on 12/07/2026
+2026-12-07 16:34:37.748123 - Pushing Changes by ts: Changes saved
