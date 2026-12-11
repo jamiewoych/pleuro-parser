@@ -3910,3 +3910,19 @@
 2026-12-11 22:00:17.615890 - Pushing Changes by jw: Changes saved
 2026-12-11 22:01:44.032406 - Euthanized by jw: SAL_445 on 11/10/2026
 2026-12-11 22:01:45.358325 - Pushing Changes by jw: Changes saved
+2026-12-11 22:02:41.664739 - Animals moved by jw: SAL_246 to Rack 13 - Off
+2026-12-11 22:04:21.651855 - Animals moved by jw: SAL_625 to Rack 13 - Off
+2026-12-11 22:04:55.492888 - Animals moved by jw: SAL_852 to Rack 13 - Off
+2026-12-11 22:05:30.128436 - Animals moved by jw: SAL_759 to Rack 13 - Off
+2026-12-11 22:05:30.129712 - Animals moved by jw: SAL_762 to Rack 13 - Off
+2026-12-11 22:06:00.750141 - Animals moved by jw: SAL_914 to Rack 13 - Off
+2026-12-11 22:07:24.885008 - Animals moved by jw: SAL_365 to Rack 13 - Off
+2026-12-11 22:07:24.886580 - Animals moved by jw: SAL_1052 to Rack 13 - Off
+2026-12-11 22:07:24.887875 - Animals moved by jw: SAL_1053 to Rack 13 - Off
+2026-12-11 22:13:35.554355 - Edit by jw: SAL_1230 - Experimental_History: fridged 11/22/25 → missing 12/2026 from r9b2
+2026-12-11 22:13:45.302842 - Animals moved by jw: SAL_1230 to Rack 13 - Off
+2026-12-11 22:17:57.183704 - Edit by jw: SAL_396 - Experimental_History: nan → missing 12/2026 from terra k r10c4
+2026-12-11 22:17:57.394074 - Edit by jw: SAL_412 - Experimental_History: nan → missing 12/2026 from terra k r10c4
+2026-12-11 22:18:07.066112 - Animals moved by jw: SAL_396 to Rack 13 - Off
+2026-12-11 22:18:07.067544 - Animals moved by jw: SAL_412 to Rack 13 - Off
+2026-12-11 22:23:07.850097 - Pushing Changes by jw: Changes saved
