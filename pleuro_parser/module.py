@@ -926,7 +926,7 @@ class Rack:
         
         blocked_tanks = { #! Can be adjusted if smaller tanks replace large tanks
             "Rack 1": ["C4"], #polypterus tank in two slots
-            "Rack 3": ["A2", "A4", "B2", "C2"], #Large breeding tanks
+            "Rack 3": ["A2", "B2","B4", "C2", "C4"], #Large breeding tanks
             "Rack 10": ["C1"], #Bucket lives here
             "Rack 12": ["B2", "B3", "B5", "C2", "C3", "C5", "D2", "D3", "D5"], #Breeding tanks
             "Rack 13 - Off": ["A3", "A4","B1", "B2", "B3", "B4", "C1", "C2", "C3", "C4"] # This rack doesnt really exist - for noting which animals are off rack
@@ -1102,7 +1102,7 @@ full_tanks = [f"{row}{col}" for row in "ABCD" for col in range(1, 6)]     # A1â€
 #When a large tank is in the place of two tank slots 
 blocked_tanks = { #! Can be adjusted if smaller tanks replace large tanks
     "Rack 1": ["C4"], #polypterus tank in two slots
-    "Rack 3": ["B2", "C2"], #Large breeding tanks, 
+    "Rack 3": ["A2", "B2","B4", "C2", "C4"], #Large breeding tanks, 
     "Rack 10": ["C1"], #Bucket lives here
     "Rack 12": ["B2", "B3", "B5", "C2", "C3", "C5", "D2", "D3", "D5"],
     "Rack 13 - Off": ["A3", "A4","B1", "B2", "B3", "B4", "C1", "C2", "C3", "C4"] # This rack doesnt really exist - for noting which animals are off rack #Breeding tanks
