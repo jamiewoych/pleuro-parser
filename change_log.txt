@@ -3891,3 +3891,10 @@
 2026-12-11 21:11:41.912998 - Pushing Changes by jw: Changes saved
 2026-12-11 21:19:50.837688 - Pushing Changes by jw: Changes saved
 2026-12-11 21:21:01.705066 - Pushing Changes by jw: Changes saved
+2026-12-11 21:24:47.286535 - Animals moved by jw: SAL_310 to Rack 3
+2026-12-11 21:24:47.288228 - Animals moved by jw: SAL_311 to Rack 3
+2026-12-11 21:24:47.289876 - Animals moved by jw: SAL_312 to Rack 3
+2026-12-11 21:25:44.923219 - Animals moved by jw: SAL_307 to Rack 3
+2026-12-11 21:25:44.925936 - Animals moved by jw: SAL_308 to Rack 3
+2026-12-11 21:25:44.929374 - Animals moved by jw: SAL_309 to Rack 3
+2026-12-11 21:26:58.543455 - Pushing Changes by jw: Changes saved
