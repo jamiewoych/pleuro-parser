@@ -374,7 +374,7 @@ with capture_stdout_to_sidebar():
         try:
             euth_log_df = pd.read_csv(R.euthanasia_log_file)
 
-            st.dataframe(euth_log_df, width = True)
+            st.dataframe(euth_log_df, width = 'stretch')
 
             # Add filter widgets
             protocols = sorted(euth_log_df["Protocol_Number"].dropna().unique())
