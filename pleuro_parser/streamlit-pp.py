@@ -182,7 +182,7 @@ with capture_stdout_to_sidebar():
                     results = R.search_salamanders(**search_kwargs)
                     if isinstance(results, pd.DataFrame): #check if search results in dataframe
                             st.subheader("Search Results")
-                            st.dataframe(results, width=True)
+                            st.dataframe(results, width='stretch')
 
                             #Summary counts
                             total_animals = len(R.inventory)
@@ -212,7 +212,7 @@ with capture_stdout_to_sidebar():
             st.subheader("Current Inventory")
             try:
                     inventory_df = pd.read_csv(R.inventory_file)
-                    st.dataframe(inventory_df, width=True)
+                    st.dataframe(inventory_df, width='stretch')
             except Exception as e:
                     st.error(f"Could not load inventory: {e}")
 
@@ -314,7 +314,7 @@ with capture_stdout_to_sidebar():
             current_inventory_entry = R.inventory[R.inventory["Animal_ID"] == animal_id]
             if not current_inventory_entry.empty:
                 st.markdown(f"**Current Inventory Entry for {animal_id}:**")
-                st.dataframe(current_inventory_entry, width=True)
+                st.dataframe(current_inventory_entry, width='stretch')
             else:
                 st.warning(f"No inventory entry found for {animal_id}.")
 
@@ -398,7 +398,7 @@ with capture_stdout_to_sidebar():
                 filtered_df["DOD"] = pd.to_datetime(filtered_df["DOD"], errors="coerce")
                 filtered_df = filtered_df[filtered_df["DOD"].dt.year.isin(selected_year)]
 
-            st.dataframe(filtered_df, width=True)
+            st.dataframe(filtered_df, width='stretch')
 
         except Exception as e:
             st.error(f"Could not load euthanasia log: {e}")
@@ -431,7 +431,7 @@ with capture_stdout_to_sidebar():
 
                     if adult_summary is not None and not adult_summary.empty:
                         st.write("Animals Euthanized for Date Range")
-                        st.dataframe(adult_summary, width=True)
+                        st.dataframe(adult_summary, width='stretch')
 
                     else:
                             st.info("No euthanasia data matched the selected filters.")
@@ -439,7 +439,7 @@ with capture_stdout_to_sidebar():
                     # Display Larval summary
                     if larval_summary is not None and not larval_summary.empty:
                         st.write("Larval Euthanasia Summary")
-                        st.dataframe(larval_summary, width=True)
+                        st.dataframe(larval_summary, width='stretch')
                     else:
                         st.info("No larval euthanasia data matched the selected filters.")
 
@@ -450,7 +450,7 @@ with capture_stdout_to_sidebar():
         st.subheader("Larval Euthanasia Log")
         try:
             larval_euth_log = pd.read_csv(R.larval_euth_file)
-            st.dataframe(larval_euth_log, width=True)
+            st.dataframe(larval_euth_log, width='stretch')
         except Exception as e:
             st.error(f"Could not load log: {e}")
 
@@ -459,7 +459,7 @@ with capture_stdout_to_sidebar():
         st.subheader("Current Inventory")
         try:
             inventory_df = pd.read_csv(R.inventory_file)
-            st.dataframe(inventory_df, width=True)
+            st.dataframe(inventory_df, width='stretch')
         except Exception as e:
             st.error(f"Could not load inventory: {e}")
 
@@ -467,7 +467,7 @@ with capture_stdout_to_sidebar():
         st.subheader("Last Saved Inventory State")
         try:
             state_df = pd.read_csv(R.filename)
-            st.dataframe(state_df, width=True)
+            st.dataframe(state_df, width='stretch')
         except Exception as e:
             st.error(f"Could not load inventory state: {e}")
 
@@ -486,7 +486,7 @@ with capture_stdout_to_sidebar():
         st.subheader("Clutches")
         try:
             larval_info = pd.read_csv(R.clutches_file)
-            st.dataframe(larval_info, width=True)
+            st.dataframe(larval_info, width='stretch')
         except Exception as e:
             st.error(f"Could not load info: {e}")
 
@@ -499,7 +499,7 @@ with capture_stdout_to_sidebar():
             if animal_ids:
                 st.markdown("**Current Metadata for Selected Animals:**")
                 current_rows = R.inventory[R.inventory["Animal_ID"].isin(move_id)]
-                st.dataframe(current_rows, width=True)
+                st.dataframe(current_rows, width='stretch')
 
             target_rack = st.selectbox("Target Rack", [
                     "Rack 1", "Rack 2", "Rack 3", "Rack 4", "Rack 5", "Rack 6", "Rack 7", "Rack 8", "Rack 9", "Rack 10", "Rack 11", "Rack 12", "Rack 13 - Off"])
@@ -514,7 +514,7 @@ with capture_stdout_to_sidebar():
                             
                             st.markdown("**Metadata for Animals Moved:**")
                             current_rows = R.inventory[R.inventory["Animal_ID"].isin(move_id)]
-                            st.dataframe(current_rows, width=True)
+                            st.dataframe(current_rows, width='stretch')
 
                     else:
                             st.warning("Please provide Animal ID, target rack, and tank.")
@@ -527,7 +527,7 @@ with capture_stdout_to_sidebar():
             if animal_ids:
                 st.markdown("**Current Metadata for Selected Animals:**")
                 current_rows = R.inventory[R.inventory["Animal_ID"].isin(animal_ids)]
-                st.dataframe(current_rows, width=True)
+                st.dataframe(current_rows, width='stretch')
 
                 edit_fields = {
                 "Environmental_Condition": st.selectbox("Environmental Condition Change", ["", "Aquatic", "Terrestrial", "Reaqua"]),
@@ -560,7 +560,7 @@ with capture_stdout_to_sidebar():
                         st.markdown("**Updated Metadata:**")
                         updated_rows = R.inventory[R.inventory["Animal_ID"].isin(animal_ids)]
                         styled_df = R.highlight_changes(updated_rows, current_rows)
-                        st.dataframe(styled_df, width=True)
+                        st.dataframe(styled_df, width='stretch')
                     else: 
                         st.warning("No changes specified")
 
