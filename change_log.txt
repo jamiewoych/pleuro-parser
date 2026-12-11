@@ -3882,3 +3882,10 @@
 2026-12-11 19:13:04.169909 - Pushing Changes by gg2900: Changes saved
 2026-12-11 19:48:06.639885 - Custom Message by jw: removed missing animals manually from inventory
 2026-12-11 19:48:08.679853 - Pushing Changes by jw: Changes saved
+2026-12-11 20:40:00.870944 - Animals moved by jw: SAL_718 to Rack 13 - Off
+2026-12-11 20:40:00.872817 - Animals moved by jw: SAL_725 to Rack 13 - Off
+2026-12-11 20:40:00.874106 - Animals moved by jw: SAL_726 to Rack 13 - Off
+2026-12-11 20:40:00.875106 - Animals moved by jw: SAL_727 to Rack 13 - Off
+2026-12-11 20:40:00.876174 - Animals moved by jw: SAL_728 to Rack 13 - Off
+2026-12-11 20:40:00.877132 - Animals moved by jw: SAL_729 to Rack 13 - Off
+2026-12-11 21:11:41.912998 - Pushing Changes by jw: Changes saved
