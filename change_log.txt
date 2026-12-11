@@ -3906,3 +3906,5 @@
 2026-12-11 21:49:37.699213 - Animals moved by jw: SAL_045 to Rack 13 - Off
 2026-12-11 21:52:25.815780 - Animals moved by jw: SAL_583 to Rack 7
 2026-12-11 21:53:31.040505 - Pushing Changes by jw: Changes saved
+2026-12-11 22:00:15.918885 - Euthanized by jw: SAL_247 on 12/11/2026
+2026-12-11 22:00:17.615890 - Pushing Changes by jw: Changes saved
