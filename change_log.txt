@@ -3968,3 +3968,31 @@
 2026-12-14 21:08:44.491934 - Edit by jw: SAL_857 - Diet: nan → Gummy Schedule
 2026-12-14 21:08:44.813509 - Edit by jw: SAL_858 - Diet: nan → Gummy Schedule
 2026-12-14 21:08:49.942780 - Pushing Changes by jw: Changes saved
+2026-12-14 21:21:33.710748 - Animals moved by jw: SAL_1251 to Rack 2
+2026-12-14 21:21:33.712907 - Animals moved by jw: SAL_1252 to Rack 2
+2026-12-14 21:21:33.715277 - Animals moved by jw: SAL_1253 to Rack 2
+2026-12-14 21:21:33.716968 - Animals moved by jw: SAL_1254 to Rack 2
+2026-12-14 21:21:33.718535 - Animals moved by jw: SAL_1255 to Rack 2
+2026-12-14 21:21:33.720519 - Animals moved by jw: SAL_1256 to Rack 2
+2026-12-14 21:21:33.721949 - Animals moved by jw: SAL_1257 to Rack 2
+2026-12-14 21:21:33.723379 - Animals moved by jw: SAL_1258 to Rack 2
+2026-12-14 21:22:52.627197 - Animals moved by jw: SAL_1259 to Rack 4
+2026-12-14 21:22:52.629680 - Animals moved by jw: SAL_1260 to Rack 4
+2026-12-14 21:22:52.631495 - Animals moved by jw: SAL_1261 to Rack 4
+2026-12-14 21:22:52.633155 - Animals moved by jw: SAL_1262 to Rack 4
+2026-12-14 21:22:52.635221 - Animals moved by jw: SAL_1263 to Rack 4
+2026-12-14 21:22:52.636976 - Animals moved by jw: SAL_1264 to Rack 4
+2026-12-14 21:22:52.638789 - Animals moved by jw: SAL_1265 to Rack 4
+2026-12-14 21:22:52.641032 - Animals moved by jw: SAL_1266 to Rack 4
+2026-12-14 21:24:02.537002 - Animals moved by jw: SAL_1267 to Rack 2
+2026-12-14 21:24:02.538798 - Animals moved by jw: SAL_1268 to Rack 2
+2026-12-14 21:24:02.543141 - Animals moved by jw: SAL_1269 to Rack 2
+2026-12-14 21:24:02.546860 - Animals moved by jw: SAL_1270 to Rack 2
+2026-12-14 21:24:02.548995 - Animals moved by jw: SAL_1271 to Rack 2
+2026-12-14 21:24:02.551949 - Animals moved by jw: SAL_1272 to Rack 2
+2026-12-14 21:24:02.553562 - Animals moved by jw: SAL_1273 to Rack 2
+2026-12-14 21:24:02.555359 - Animals moved by jw: SAL_1274 to Rack 2
+2026-12-14 21:28:17.992638 - Added animals by jw: 8 animals added to Rack 5 in A1.
+2026-12-14 21:28:27.626707 - Added animals by jw: 8 animals added to Rack 5 in A3.
+2026-12-14 21:28:34.361825 - Added animals by jw: 8 animals added to Rack 5 in A4.
+2026-12-14 21:28:39.824732 - Pushing Changes by jw: Changes saved
