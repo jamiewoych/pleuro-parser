@@ -341,9 +341,9 @@ SAL_840,AABF2564,Rack 10,A3,12/10/24 0:00,Terra C,Terrestrial,Unknown,,WT,,Pleur
 SAL_841,AABF2564,Rack 10,A3,12/10/24 0:00,Terra C,Terrestrial,Unknown,,WT,,Pleurodeles waltl,fridged > St 37,,4/15/26,,
 SAL_842,AABF2564,Rack 10,A3,12/10/24 0:00,Terra C,Terrestrial,Unknown,,WT,,Pleurodeles waltl,fridged > St 37,,4/15/26,,
 SAL_852,AABL1550,Rack 13 - Off,A2,1/3/25 0:00,,Aquatic,Unknown,,WT,MK - 84dpi regeneration,Pleurodeles waltl,missing as of 12/2026 from r2d5,,,,
-SAL_856,AABL1550,Rack 2,D5,1/3/25 0:00,,Aquatic,Unknown,,WT,,Pleurodeles waltl,fridged 1/6-1/27,,,,
-SAL_857,AABL1550,Rack 2,D5,1/3/25 0:00,,Aquatic,Unknown,,WT,,Pleurodeles waltl,fridged 1/6-1/27,,,,
-SAL_858,AABL1550,Rack 2,D5,1/3/25 0:00,,Aquatic,Unknown,,WT,,Pleurodeles waltl,fridged 1/6-1/27,,,,
+SAL_856,AABL1550,Rack 8,C4,1/3/25 0:00,,Aquatic,Unknown,,WT,,Pleurodeles waltl,fridged 1/6-1/27,,,,Gummy Schedule
+SAL_857,AABL1550,Rack 8,C4,1/3/25 0:00,,Aquatic,Unknown,,WT,,Pleurodeles waltl,fridged 1/6-1/27,,,,Gummy Schedule
+SAL_858,AABL1550,Rack 8,C4,1/3/25 0:00,,Aquatic,Unknown,,WT,,Pleurodeles waltl,fridged 1/6-1/27,,,,Gummy Schedule
 SAL_914,AABL1550,Rack 13 - Off,A2,12/10/24 0:00,Aqua F,Aquatic,Unknown,,WT,JW/AMMM terraf/reaqua matched,Pleurodeles waltl,missing as of 12/2026 from r5b2,,,,Gummy Schedule
 SAL_915,AABL1550,Rack 8,B3,12/10/24 0:00,Aqua F,Aquatic,Unknown,,WT,JW/AMMM terraf/reaqua matched,Pleurodeles waltl,,,,,Gummy Schedule
 SAL_916,AABL1550,Rack 8,B3,12/10/24 0:00,Aqua F,Aquatic,Unknown,,WT,JW/AMMM terraf/reaqua matched,Pleurodeles waltl,,,,,Gummy Schedule
@@ -373,11 +373,11 @@ SAL_944,AABL1550,Rack 4,A1,5/20/25 0:00,,Aquatic,Unknown,,hsyn-GCaMP6s,,Pleurode
 SAL_945,AABL1550,Rack 4,A1,5/20/25 0:00,,Aquatic,Unknown,,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
 SAL_946,AABL1550,Rack 4,A1,5/20/25 0:00,,Aquatic,Unknown,,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
 SAL_947,AABL1550,Rack 4,A1,5/20/25 0:00,,Aquatic,Unknown,,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_948,AABL1550,Rack 4,C4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_949,AABL1550,Rack 4,C4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_950,AABL1550,Rack 4,C4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_951,AABL1550,Rack 4,C4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_952,AABL1550,Rack 4,C4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
+SAL_948,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_949,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_950,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_951,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_952,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
 SAL_955,AABL1550,Rack 11,C3,8/14/25 0:00,Terra V,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,injected with AAVrg-tdt on 4/28/26-4/29/26,,4/29/26,,
 SAL_956,AABL1550,Rack 2,A3,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
 SAL_957,AABL1550,Rack 2,A3,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
@@ -386,12 +386,12 @@ SAL_960,AABL1550,Rack 2,A3,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleuro
 SAL_961,AABL1550,Rack 2,A3,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
 SAL_963,AABL1550,Rack 11,C3,8/14/25 0:00,Terra V,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,injected with AAVrg-tdt on 4/28/26-4/29/26,,4/29/26,,
 SAL_964,AABL1550,Rack 11,C3,8/14/25 0:00,Terra V,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,injected with AAVrg-tdt on 4/28/26-4/29/26,,4/29/26,,
-SAL_965,AABL1550,Rack 7,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_966,AABL1550,Rack 7,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_967,AABL1550,Rack 7,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_968,AABL1550,Rack 7,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_969,AABL1550,Rack 7,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
-SAL_970,AABL1550,Rack 7,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
+SAL_965,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_966,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_967,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_968,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_969,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
+SAL_970,AABL1550,Rack 10,C2,8/14/25 0:00,Terra I,Terrestrial,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,2026-12-14,,Gummy Schedule
 SAL_971,AABL1550,Rack 4,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
 SAL_972,AABL1550,Rack 4,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
 SAL_973,AABL1550,Rack 4,A4,8/14/25 0:00,,Aquatic,Unknown,F2,hsyn-GCaMP6s,,Pleurodeles waltl,,,,,
