@@ -3996,3 +3996,19 @@
 2026-12-14 21:28:27.626707 - Added animals by jw: 8 animals added to Rack 5 in A3.
 2026-12-14 21:28:34.361825 - Added animals by jw: 8 animals added to Rack 5 in A4.
 2026-12-14 21:28:39.824732 - Pushing Changes by jw: Changes saved
+2026-12-15 17:35:35.964032 - Euthanized by gg2900: SAL_1510 on 12/14/2026
+2026-12-15 17:36:00.025828 - Euthanized by gg2900: SAL_1511 on 12/14/2026
+2026-12-15 17:36:10.894222 - Euthanized by gg2900: SAL_1512 on 12/14/2026
+2026-12-15 17:36:24.941699 - Euthanized by gg2900: SAL_1513 on 12/14/2026
+2026-12-15 17:36:36.056787 - Euthanized by gg2900: SAL_1514 on 12/14/2026
+2026-12-15 17:36:55.427901 - Euthanized by gg2900: SAL_1515 on 12/14/2026
+2026-12-15 17:37:20.671437 - Euthanized by gg2900: SAL_1516 on 12/14/2026
+2026-12-15 17:37:41.222793 - Euthanized by gg2900: SAL_1517 on 12/14/2026
+2026-12-15 17:37:53.780327 - Euthanized by gg2900: SAL_1518 on 12/14/2026
+2026-12-15 17:38:32.357636 - Euthanized by gg2900: SAL_1519 on 12/14/2026
+2026-12-15 17:38:40.765797 - Euthanized by gg2900: SAL_1520 on 12/14/2026
+2026-12-15 17:38:55.799531 - Euthanized by gg2900: SAL_1521 on 12/14/2026
+2026-12-15 17:39:04.999107 - Euthanized by gg2900: SAL_1522 on 12/14/2026
+2026-12-15 17:39:16.246801 - Euthanized by gg2900: SAL_1523 on 12/14/2026
+2026-12-15 17:39:26.755524 - Euthanized by gg2900: SAL_1524 on 12/14/2026
+2026-12-15 17:39:34.698885 - Pushing Changes by gg2900: Changes saved
