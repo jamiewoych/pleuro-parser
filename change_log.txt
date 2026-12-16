@@ -4020,3 +4020,8 @@
 2026-12-16 21:18:27.086542 - Pushing Changes by NJC: Changes saved
 2026-12-16 21:18:57.756709 - Euthanized by NJC: SAL_053 on 12/15/2026
 2026-12-16 21:19:00.843937 - Pushing Changes by NJC: Changes saved
+2026-12-16 21:31:17.512434 - Edit by MK: SAL_1369 - Experimental_Holds: nan → MK/LDVA, enhancer EPs; Protocol_Number: AABF2564 → AABI2617; Experimental_History: nan → electroporated 12/16
+2026-12-16 21:31:17.560890 - Edit by MK: SAL_1370 - Experimental_Holds: nan → MK/LDVA, enhancer EPs; Protocol_Number: AABF2564 → AABI2617; Experimental_History: nan → electroporated 12/16
+2026-12-16 21:31:17.624439 - Edit by MK: SAL_1192 - Experimental_Holds: nan → MK/LDVA, enhancer EPs; Protocol_Number: AABF2564 → AABI2617; Experimental_History: nan → electroporated 12/16
+2026-12-16 21:31:17.698739 - Edit by MK: SAL_1193 - Experimental_Holds: nan → MK/LDVA, enhancer EPs; Protocol_Number: AABF2564 → AABI2617; Experimental_History: nan → electroporated 12/16
+2026-12-16 21:31:25.699814 - Pushing Changes by MK: Changes saved
