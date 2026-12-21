@@ -4025,3 +4025,5 @@
 2026-12-16 21:31:17.624439 - Edit by MK: SAL_1192 - Experimental_Holds: nan → MK/LDVA, enhancer EPs; Protocol_Number: AABF2564 → AABI2617; Experimental_History: nan → electroporated 12/16
 2026-12-16 21:31:17.698739 - Edit by MK: SAL_1193 - Experimental_Holds: nan → MK/LDVA, enhancer EPs; Protocol_Number: AABF2564 → AABI2617; Experimental_History: nan → electroporated 12/16
 2026-12-16 21:31:25.699814 - Pushing Changes by MK: Changes saved
+2026-12-21 23:15:27.397251 - Euthanized by AM: SAL_1157 on 12/21/2026
+2026-12-21 23:15:30.024681 - Pushing Changes by AM: Changes saved
