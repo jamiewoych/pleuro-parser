@@ -4053,3 +4053,8 @@
 2026-12-27 20:10:40.584217 - Edit by jw: SAL_378 - RFID: nan → 3D6.154D7DF30
 2026-12-27 20:12:32.872500 - Edit by jw: SAL_379 - RFID: nan → 3D6.154D6014F
 2026-12-27 20:12:34.064370 - Pushing Changes by jw: Changes saved
+2026-12-27 22:34:49.955628 - Animals moved by jw: SAL_015 to Rack 12
+2026-12-27 22:35:08.172165 - Animals moved by jw: SAL_377 to Rack 12
+2026-12-27 22:35:08.173947 - Animals moved by jw: SAL_378 to Rack 12
+2026-12-27 22:35:08.175426 - Animals moved by jw: SAL_379 to Rack 12
+2026-12-27 22:35:10.330273 - Pushing Changes by jw: Changes saved
