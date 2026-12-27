@@ -4047,3 +4047,9 @@
 2026-12-27 19:27:31.880262 - Added animals by jw: 9 animals added to Rack 9 in C2.
 2026-12-27 19:28:01.054924 - Added animals by jw: 9 animals added to Rack 9 in C3.
 2026-12-27 19:28:12.557303 - Pushing Changes by jw: Changes saved
+2026-12-27 19:28:22.684827 - Added animals by jw: 9 animals added to Rack 9 in C4.
+2026-12-27 20:05:29.519937 - Edit by jw: SAL_015 - RFID: 3D6.1534D7A710 → 3D6.1534D79CF4
+2026-12-27 20:08:43.515627 - Edit by jw: SAL_377 - RFID: nan → 3D6.154D7A3D2
+2026-12-27 20:10:40.584217 - Edit by jw: SAL_378 - RFID: nan → 3D6.154D7DF30
+2026-12-27 20:12:32.872500 - Edit by jw: SAL_379 - RFID: nan → 3D6.154D6014F
+2026-12-27 20:12:34.064370 - Pushing Changes by jw: Changes saved
