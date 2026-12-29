@@ -4058,3 +4058,10 @@
 2026-12-27 22:35:08.173947 - Animals moved by jw: SAL_378 to Rack 12
 2026-12-27 22:35:08.175426 - Animals moved by jw: SAL_379 to Rack 12
 2026-12-27 22:35:10.330273 - Pushing Changes by jw: Changes saved
+2026-12-29 13:52:46.353834 - Euthanized by EG: SAL_718 on 11/20/2026
+2026-12-29 13:53:14.297941 - Euthanized by EG: SAL_725 on 11/20/2026
+2026-12-29 13:53:39.204994 - Euthanized by EG: SAL_726 on 11/20/2026
+2026-12-29 13:54:03.263090 - Euthanized by EG: SAL_727 on 11/20/2026
+2026-12-29 13:54:19.705082 - Euthanized by EG: SAL_728 on 11/20/2026
+2026-12-29 13:54:34.202452 - Euthanized by EG: SAL_729 on 11/20/2026
+2026-12-29 13:54:42.027602 - Pushing Changes by EG: Changes saved
